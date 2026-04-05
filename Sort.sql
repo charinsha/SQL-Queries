@@ -1,0 +1,2 @@
+SELECT * FROM Tracks
+ORDER BY Duration DESC;
